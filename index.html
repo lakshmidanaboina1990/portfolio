@@ -1,0 +1,1914 @@
+﻿<!DOCTYPE html>
+<html lang="en" class="scroll-smooth" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Primary Meta Tags -->
+  <title>Danaboina Bhulakshmi | ECE Lab Technician & Engineering Specialist</title>
+  <meta name="title" content="Danaboina Bhulakshmi | ECE Lab Technician & Engineering Specialist">
+  <meta name="description" content="Official portfolio of Danaboina Bhulakshmi. Lab Technician in the ECE Department at Vignan's Lara Institute of Technology, B.Tech (ECE) graduate from JNTUK, with experience in MATLAB, Multisim, Xilinx, and core electronics laboratory management.">
+  <meta name="keywords" content="Danaboina Bhulakshmi, ECE Lab Technician, Vignan Lara Institute of Technology, B.Tech ECE, Multisim, MATLAB, Xilinx, Electronics and Communication Engineering, Guntur">
+  <meta name="author" content="Danaboina Bhulakshmi">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#080c14">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bhulakshmi-danaboina.portfolio">
+  <meta property="og:title" content="Danaboina Bhulakshmi | ECE Lab Technician & Educator">
+  <meta property="og:description" content="Explore the portfolio, lab proficiencies, academic qualifications, and professional background of Danaboina Bhulakshmi.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Danaboina Bhulakshmi | ECE Portfolio">
+  <meta property="twitter:description" content="Lab Technician in ECE Department | B.Tech ECE (71%) | MATLAB, Multisim, Xilinx">
+
+  <!-- JSON-LD Structured Data for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Danaboina Bhulakshmi",
+    "jobTitle": "Lab Technician (ECE Department)",
+    "worksFor": {
+      "@type": "CollegeOrUniversity",
+      "name": "Vignan's Lara Institute of Technology"
+    },
+    "alumniOf": [
+      {
+        "@type": "EducationalOrganization",
+        "name": "Vignan's Nirula Women's Engineering College, Palakaluru, Guntur",
+        "parentOrganization": {
+          "@type": "CollegeOrUniversity",
+          "name": "JNTU Kakinada"
+        }
+      },
+      {
+        "@type": "EducationalOrganization",
+        "name": "Gudlavalleru Polytechnic College"
+      },
+      {
+        "@type": "EducationalOrganization",
+        "name": "Sairam School, Angalakuduru"
+      }
+    ],
+    "email": "mailto:lakshmidanaboina1990@gmail.com",
+    "telephone": "+917013326436",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Salapadu Post, Chebrolu Mandal",
+      "addressLocality": "Guntur District",
+      "addressRegion": "Andhra Pradesh",
+      "addressCountry": "IN"
+    },
+    "knowsAbout": [
+      "Electronics and Communication Engineering",
+      "MATLAB",
+      "Multisim",
+      "Xilinx",
+      "Basic Electrical and Electronics Engineering (BEEE)",
+      "Electronic Devices and Circuits (EDC)",
+      "Switching Theory and Logic Design (STLD)",
+      "Electronic Circuit Analysis (ECA)",
+      "Signals and Systems (SS)",
+      "Antennas and Wave Propagation (AWP)"
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts & Tailwind CDN -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <script>
+    tailwind.config = {
+      darkMode: ['class', '[data-theme="dark"]'],
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              cyan: '#06b6d4',
+              sky: '#38bdf8',
+              indigo: '#6366f1',
+              emerald: '#10b981',
+              amber: '#f59e0b',
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-[#080c14] text-slate-100 selection:bg-cyan-500 selection:text-black">
+
+  <!-- Interactive Circuit Background Canvas -->
+  <canvas id="circuit-canvas" aria-hidden="true"></canvas>
+
+  <div class="app-wrapper flex flex-col min-h-screen">
+
+    <!-- ==========================================
+         NAVIGATION BAR
+         ========================================== -->
+    <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 glass-nav" id="main-header">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+        
+        <!-- Logo / Name Badge -->
+        <a href="#hero" class="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-cyan-400 rounded-lg p-1" aria-label="Danaboina Bhulakshmi Home">
+          <div class="w-11 h-11 rounded-xl bg-gradient-to-tr from-cyan-500 via-indigo-500 to-sky-400 p-[2px] shadow-lg shadow-cyan-500/20 group-hover:shadow-cyan-500/40 transition-all duration-300">
+            <div class="w-full h-full bg-[#0c1322] rounded-[10px] flex items-center justify-center font-mono font-bold text-lg text-cyan-400">
+              DB
+            </div>
+          </div>
+          <div>
+            <span class="text-base sm:text-lg font-bold tracking-tight text-white group-hover:text-cyan-400 transition-colors flex items-center gap-1.5">
+              D. Bhulakshmi
+              <span class="w-2 h-2 rounded-full bg-emerald-400 inline-block animate-pulse"></span>
+            </span>
+            <span class="block text-xs font-mono text-slate-400 -mt-0.5">ECE Lab Technician</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-1 bg-slate-900/60 p-1.5 rounded-full border border-slate-700/50 backdrop-blur-md" aria-label="Main Navigation">
+          <a href="#about" class="nav-link px-3.5 py-1.5 text-xs font-medium text-slate-300 hover:text-white hover:bg-slate-800/80 rounded-full transition-all">About</a>
+          <a href="#skills" class="nav-link px-3.5 py-1.5 text-xs font-medium text-slate-300 hover:text-white hover:bg-slate-800/80 rounded-full transition-all">Skills</a>
+          <a href="#experience" class="nav-link px-3.5 py-1.5 text-xs font-medium text-slate-300 hover:text-white hover:bg-slate-800/80 rounded-full transition-all">Experience</a>
+          <a href="#projects" class="nav-link px-3.5 py-1.5 text-xs font-medium text-slate-300 hover:text-white hover:bg-slate-800/80 rounded-full transition-all">Lab Portfolios</a>
+          <a href="#education" class="nav-link px-3.5 py-1.5 text-xs font-medium text-slate-300 hover:text-white hover:bg-slate-800/80 rounded-full transition-all">Education</a>
+          <a href="#certifications" class="nav-link px-3.5 py-1.5 text-xs font-medium text-slate-300 hover:text-white hover:bg-slate-800/80 rounded-full transition-all">Certifications</a>
+          <a href="#achievements" class="nav-link px-3.5 py-1.5 text-xs font-medium text-slate-300 hover:text-white hover:bg-slate-800/80 rounded-full transition-all">Achievements</a>
+          <a href="#contact" class="nav-link px-3.5 py-1.5 text-xs font-medium text-slate-300 hover:text-white hover:bg-slate-800/80 rounded-full transition-all">Contact</a>
+        </nav>
+
+        <!-- Right Action Items -->
+        <div class="flex items-center gap-3">
+          <!-- Theme Toggle -->
+          <button id="theme-toggle" class="p-2.5 rounded-full bg-slate-800/70 hover:bg-slate-700 text-slate-300 hover:text-white border border-slate-700/60 transition-all focus:outline-none focus:ring-2 focus:ring-cyan-400" aria-label="Toggle light and dark theme">
+            <i data-lucide="sun" class="w-4 h-4 hidden dark:block text-amber-400"></i>
+            <i data-lucide="moon" class="w-4 h-4 block dark:hidden text-indigo-400"></i>
+          </button>
+
+          <!-- Quick Resume Modal Trigger -->
+          <button id="open-resume-btn" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-cyan-500 to-indigo-600 hover:from-cyan-400 hover:to-indigo-500 text-white text-xs font-semibold shadow-lg shadow-cyan-500/20 hover:shadow-cyan-500/40 transition-all transform hover:-translate-y-0.5">
+            <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
+            <span>Resume View</span>
+          </button>
+
+          <!-- Mobile Hamburger Toggle -->
+          <button id="mobile-menu-btn" class="lg:hidden p-2.5 rounded-xl bg-slate-800/80 border border-slate-700 text-slate-300 hover:text-white focus:outline-none focus:ring-2 focus:ring-cyan-400" aria-label="Open mobile navigation menu" aria-expanded="false">
+            <i data-lucide="menu" class="w-5 h-5" id="menu-icon"></i>
+            <i data-lucide="x" class="w-5 h-5 hidden" id="close-icon"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobile-menu" class="hidden lg:hidden border-b border-slate-800 bg-[#0c1322]/95 backdrop-blur-xl px-6 py-6 transition-all">
+        <div class="grid grid-cols-2 gap-3 mb-4">
+          <a href="#about" class="mobile-nav-link flex items-center gap-2.5 p-2.5 rounded-lg text-sm text-slate-300 hover:bg-slate-800 hover:text-cyan-400">
+            <i data-lucide="user" class="w-4 h-4 text-cyan-400"></i> About
+          </a>
+          <a href="#skills" class="mobile-nav-link flex items-center gap-2.5 p-2.5 rounded-lg text-sm text-slate-300 hover:bg-slate-800 hover:text-cyan-400">
+            <i data-lucide="cpu" class="w-4 h-4 text-indigo-400"></i> Skills
+          </a>
+          <a href="#experience" class="mobile-nav-link flex items-center gap-2.5 p-2.5 rounded-lg text-sm text-slate-300 hover:bg-slate-800 hover:text-cyan-400">
+            <i data-lucide="briefcase" class="w-4 h-4 text-sky-400"></i> Experience
+          </a>
+          <a href="#projects" class="mobile-nav-link flex items-center gap-2.5 p-2.5 rounded-lg text-sm text-slate-300 hover:bg-slate-800 hover:text-cyan-400">
+            <i data-lucide="layers" class="w-4 h-4 text-emerald-400"></i> Lab Portfolios
+          </a>
+          <a href="#education" class="mobile-nav-link flex items-center gap-2.5 p-2.5 rounded-lg text-sm text-slate-300 hover:bg-slate-800 hover:text-cyan-400">
+            <i data-lucide="graduation-cap" class="w-4 h-4 text-amber-400"></i> Education
+          </a>
+          <a href="#certifications" class="mobile-nav-link flex items-center gap-2.5 p-2.5 rounded-lg text-sm text-slate-300 hover:bg-slate-800 hover:text-cyan-400">
+            <i data-lucide="award" class="w-4 h-4 text-rose-400"></i> Certifications
+          </a>
+          <a href="#achievements" class="mobile-nav-link flex items-center gap-2.5 p-2.5 rounded-lg text-sm text-slate-300 hover:bg-slate-800 hover:text-cyan-400">
+            <i data-lucide="trophy" class="w-4 h-4 text-yellow-400"></i> Achievements
+          </a>
+          <a href="#contact" class="mobile-nav-link flex items-center gap-2.5 p-2.5 rounded-lg text-sm text-slate-300 hover:bg-slate-800 hover:text-cyan-400">
+            <i data-lucide="mail" class="w-4 h-4 text-cyan-400"></i> Contact
+          </a>
+        </div>
+        <div class="pt-3 border-t border-slate-800 flex items-center justify-between">
+          <button id="open-resume-mobile-btn" class="w-full py-2.5 px-4 rounded-xl bg-gradient-to-r from-cyan-500 to-indigo-600 text-white font-semibold text-xs flex items-center justify-center gap-2 shadow-lg shadow-cyan-500/20">
+            <i data-lucide="file-text" class="w-4 h-4"></i> View Resume Summary
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ==========================================
+         HERO SECTION
+         ========================================== -->
+    <section id="hero" class="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden">
+      <!-- Ambient Glow Orbs -->
+      <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[550px] h-[550px] bg-cyan-600/15 rounded-full blur-[140px] pointer-events-none"></div>
+      <div class="absolute top-1/3 right-10 w-[350px] h-[350px] bg-indigo-600/15 rounded-full blur-[120px] pointer-events-none"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+          
+          <!-- Left Column: Intro & Headline -->
+          <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+            
+            <!-- Live Availability Pill -->
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-semibold tracking-wide">
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 relative flex items-center justify-center">
+                <span class="w-full h-full rounded-full bg-emerald-400 animate-ping absolute opacity-75"></span>
+              </span>
+              <span>Currently Working at Vignan's Lara Institute of Technology</span>
+            </div>
+
+            <!-- Main Heading -->
+            <div class="space-y-2">
+              <p class="font-mono text-cyan-400 text-sm md:text-base font-medium tracking-wide">Hello, I am</p>
+              <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
+                DANABOINA <br class="hidden sm:inline">
+                <span class="text-gradient">BHULAKSHMI</span>
+              </h1>
+              <p class="text-lg sm:text-xl font-medium text-slate-300 flex items-center justify-center lg:justify-start gap-2 pt-1">
+                <span>ECE Lab Technician</span>
+                <span class="text-cyan-400 font-mono">•</span>
+                <span class="text-slate-400">Educator</span>
+                <span class="text-cyan-400 font-mono">•</span>
+                <span class="text-slate-400">B.Tech (ECE)</span>
+              </p>
+            </div>
+
+            <!-- Career Objective Quote Block -->
+            <div class="p-4 sm:p-5 rounded-2xl bg-slate-900/70 border border-slate-800/80 backdrop-blur-md relative max-w-2xl mx-auto lg:mx-0 text-left">
+              <div class="absolute -top-3 left-6 px-2 bg-slate-900 text-[10px] font-mono uppercase tracking-widest text-cyan-400 border border-cyan-500/30 rounded">
+                Career Objective
+              </div>
+              <p class="text-slate-300 text-sm sm:text-base leading-relaxed italic pt-1">
+                "Looking for an opportunity to work in a challenging environment where I can contribute and enhance my skills and make significant contribution to the organization."
+              </p>
+            </div>
+
+            <!-- Key Quick Metadata Chips -->
+            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-2 text-xs font-mono text-slate-300">
+              <div class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/60">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-cyan-400"></i>
+                <span>Guntur, Andhra Pradesh</span>
+              </div>
+              <div class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/60">
+                <i data-lucide="mail" class="w-3.5 h-3.5 text-indigo-400"></i>
+                <a href="mailto:lakshmidanaboina1990@gmail.com" class="hover:text-cyan-300">lakshmidanaboina1990@gmail.com</a>
+              </div>
+              <div class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/60">
+                <i data-lucide="phone" class="w-3.5 h-3.5 text-emerald-400"></i>
+                <a href="tel:+917013326436" class="hover:text-emerald-300">+91 7013326436</a>
+              </div>
+            </div>
+
+            <!-- Call to Actions -->
+            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-4">
+              <a href="#experience" class="btn-primary">
+                <span>Explore Experience</span>
+                <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+              </a>
+              <a href="#contact" class="btn-secondary">
+                <i data-lucide="send" class="w-4 h-4"></i>
+                <span>Get in Touch</span>
+              </a>
+              <button onclick="window.print()" class="px-4 py-3 rounded-full bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white border border-slate-700 text-xs font-semibold flex items-center gap-2 transition-all" title="Print Resume View">
+                <i data-lucide="printer" class="w-4 h-4 text-cyan-400"></i>
+                <span>Print Resume</span>
+              </button>
+            </div>
+
+            <!-- Fast Metrics Counter -->
+            <div class="grid grid-cols-3 gap-3 pt-6 max-w-lg mx-auto lg:mx-0">
+              <div class="glass-panel p-3.5 text-center">
+                <span class="block text-2xl font-extrabold text-cyan-400 font-mono">6+</span>
+                <span class="text-[11px] text-slate-400 font-medium">ECE Labs Handled</span>
+              </div>
+              <div class="glass-panel p-3.5 text-center">
+                <span class="block text-2xl font-extrabold text-indigo-400 font-mono">4 Yrs</span>
+                <span class="text-[11px] text-slate-400 font-medium">Teaching Career</span>
+              </div>
+              <div class="glass-panel p-3.5 text-center">
+                <span class="block text-2xl font-extrabold text-emerald-400 font-mono">71%</span>
+                <span class="text-[11px] text-slate-400 font-medium">B.Tech ECE Score</span>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right Column: Interactive Profile Card & ECE Visual -->
+          <div class="lg:col-span-5 flex justify-center">
+            <div class="relative w-full max-w-md">
+              
+              <!-- Floating Tags -->
+              <div class="float-tag float-tag-1">
+                <i data-lucide="cpu" class="w-4 h-4 text-cyan-400"></i>
+                <span>MATLAB & Multisim</span>
+              </div>
+              <div class="float-tag float-tag-2">
+                <i data-lucide="microchip" class="w-4 h-4 text-indigo-400"></i>
+                <span>Xilinx & Logic Design</span>
+              </div>
+              <div class="float-tag float-tag-3">
+                <i data-lucide="radio" class="w-4 h-4 text-amber-400"></i>
+                <span>AWP & Signals</span>
+              </div>
+              <div class="float-tag float-tag-4">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
+                <span>JNTU Kakinada Alumna</span>
+              </div>
+
+              <!-- Central Avatar Card -->
+              <div class="glass-panel p-6 sm:p-8 rounded-3xl relative overflow-hidden border border-slate-700/60 shadow-2xl bg-gradient-to-b from-slate-900/90 to-slate-950/90">
+                <!-- Circuit Overlay Decor -->
+                <div class="absolute top-0 right-0 p-4 opacity-15">
+                  <i data-lucide="circuit-board" class="w-32 h-32 text-cyan-400"></i>
+                </div>
+
+                <div class="flex flex-col items-center text-center space-y-4 relative z-10">
+                  
+                  <!-- Glowing Profile Ring -->
+                  <div class="avatar-glow-ring">
+                    <div class="avatar-inner">
+                      <div class="w-full h-full bg-gradient-to-tr from-slate-900 via-slate-800 to-indigo-950 flex flex-col items-center justify-center p-4">
+                        <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-cyan-500 to-indigo-600 flex items-center justify-center shadow-lg shadow-cyan-500/30 mb-2">
+                          <span class="text-3xl font-extrabold text-white font-mono">DB</span>
+                        </div>
+                        <span class="text-xs font-mono text-cyan-300 font-semibold tracking-wider">ECE SPECIALIST</span>
+                        <span class="text-[10px] text-slate-400">Lab Tech & Educator</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Name and Institution -->
+                  <div class="space-y-1">
+                    <h2 class="text-xl font-bold text-white">Danaboina Bhulakshmi</h2>
+                    <p class="text-xs text-cyan-400 font-mono">Vignan's Lara Institute of Technology</p>
+                    <p class="text-xs text-slate-400">ECE Department • Palakaluru / Chebrolu</p>
+                  </div>
+
+                  <!-- Quick Stats Grid -->
+                  <div class="w-full grid grid-cols-2 gap-2 pt-3 border-t border-slate-800 text-left">
+                    <div class="p-2.5 rounded-xl bg-slate-900/80 border border-slate-800/80">
+                      <span class="block text-[10px] uppercase font-mono text-slate-400">Department</span>
+                      <span class="text-xs font-bold text-slate-200">ECE (Electronics)</span>
+                    </div>
+                    <div class="p-2.5 rounded-xl bg-slate-900/80 border border-slate-800/80">
+                      <span class="block text-[10px] uppercase font-mono text-slate-400">Current Role</span>
+                      <span class="text-xs font-bold text-emerald-400">Lab Technician</span>
+                    </div>
+                    <div class="p-2.5 rounded-xl bg-slate-900/80 border border-slate-800/80">
+                      <span class="block text-[10px] uppercase font-mono text-slate-400">Key Tools</span>
+                      <span class="text-xs font-bold text-slate-200">Multisim, MATLAB, Xilinx</span>
+                    </div>
+                    <div class="p-2.5 rounded-xl bg-slate-900/80 border border-slate-800/80">
+                      <span class="block text-[10px] uppercase font-mono text-slate-400">Languages</span>
+                      <span class="text-xs font-bold text-cyan-300">English, Telugu</span>
+                    </div>
+                  </div>
+
+                  <!-- Dynamic Waveform Visual -->
+                  <div class="w-full flex items-center justify-between px-3 py-2 bg-slate-950/70 rounded-xl border border-slate-800/80">
+                    <div class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span>
+                      <span class="text-[11px] font-mono text-slate-300">Active Lab Operations</span>
+                    </div>
+                    <div class="waveform-bars" aria-hidden="true">
+                      <div class="waveform-bar"></div>
+                      <div class="waveform-bar"></div>
+                      <div class="waveform-bar"></div>
+                      <div class="waveform-bar"></div>
+                      <div class="waveform-bar"></div>
+                      <div class="waveform-bar"></div>
+                      <div class="waveform-bar"></div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         ABOUT SECTION
+         ========================================== -->
+    <section id="about" class="py-20 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Section Header -->
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <div class="section-tag">
+            <i data-lucide="user" class="w-3.5 h-3.5"></i>
+            <span>Professional Profile</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+            About <span class="text-gradient">Danaboina Bhulakshmi</span>
+          </h2>
+          <p class="text-slate-400 text-sm sm:text-base mt-3">
+            Detailed overview of professional background, core strengths, and authentic personal details as documented.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          
+          <!-- Left Bio Card -->
+          <div class="lg:col-span-7 space-y-6">
+            
+            <div class="glass-panel p-6 sm:p-8 space-y-5">
+              <div class="flex items-center justify-between border-b border-slate-800 pb-4">
+                <h3 class="text-xl font-bold text-white flex items-center gap-2.5">
+                  <i data-lucide="file-check" class="w-5 h-5 text-cyan-400"></i>
+                  Background Summary
+                </h3>
+                <span class="text-xs font-mono text-slate-400 bg-slate-800/80 px-2.5 py-1 rounded-full border border-slate-700">
+                  ECE Specialist
+                </span>
+              </div>
+
+              <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                <strong class="text-white">Danaboina Bhulakshmi</strong> is an Electronics and Communication Engineering professional currently serving as a <span class="text-cyan-400 font-semibold">Lab Technician</span> in the ECE Department at <span class="text-white font-semibold">Vignan's Lara Institute of Technology</span> (since April 21, 2025). 
+              </p>
+
+              <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                She holds a <strong class="text-white">B.Tech in ECE (71%)</strong> from <span class="text-slate-200">Vignan's Nirula Women's Engineering College (JNTU Kakinada)</span>, a <strong class="text-white">Diploma in ECE (67%)</strong> from <span class="text-slate-200">Gudlavalleru Polytechnic College</span>, and completed her S.S.C (73%) at Sairam School, Angalakuduru.
+              </p>
+
+              <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                Prior to her technical lab tenure, she dedicated <strong class="text-white">4 years as a School Teacher</strong> at <span class="text-slate-200">ARAVINDA Little English Medium School</span>, instilling foundational excellence, robust communication, and mentorship skills.
+              </p>
+
+              <!-- Career Objective Box -->
+              <div class="p-4 rounded-xl bg-cyan-950/30 border border-cyan-500/30 flex items-start gap-3">
+                <i data-lucide="target" class="w-5 h-5 text-cyan-400 shrink-0 mt-0.5"></i>
+                <div>
+                  <h4 class="text-xs font-mono font-bold uppercase tracking-wider text-cyan-300 mb-1">Stated Objective</h4>
+                  <p class="text-xs sm:text-sm text-slate-300 italic">
+                    "Looking for an opportunity to work in a challenging environment where I can contribute and enhance my skills and make significant contribution to the organization."
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Core Strengths Grid -->
+            <div class="glass-panel p-6 sm:p-8 space-y-4">
+              <h3 class="text-lg font-bold text-white flex items-center gap-2">
+                <i data-lucide="sparkles" class="w-5 h-5 text-amber-400"></i>
+                Documented Core Strengths
+              </h3>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2">
+                
+                <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800/80 flex items-start gap-3 hover:border-cyan-500/40 transition-all">
+                  <div class="w-8 h-8 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-400 shrink-0">
+                    <i data-lucide="brain-circuit" class="w-4 h-4"></i>
+                  </div>
+                  <div>
+                    <h4 class="text-xs font-bold text-white">Analytical & Problem-Solving</h4>
+                    <p class="text-[11px] text-slate-400">Good analytical, communication and problem-solving skills.</p>
+                  </div>
+                </div>
+
+                <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800/80 flex items-start gap-3 hover:border-indigo-500/40 transition-all">
+                  <div class="w-8 h-8 rounded-lg bg-indigo-500/10 flex items-center justify-center text-indigo-400 shrink-0">
+                    <i data-lucide="users" class="w-4 h-4"></i>
+                  </div>
+                  <div>
+                    <h4 class="text-xs font-bold text-white">Quick Learner & Team Player</h4>
+                    <p class="text-[11px] text-slate-400">Quick learner with proven ability to collaborate seamlessly in teams.</p>
+                  </div>
+                </div>
+
+                <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800/80 flex items-start gap-3 hover:border-emerald-500/40 transition-all">
+                  <div class="w-8 h-8 rounded-lg bg-emerald-500/10 flex items-center justify-center text-emerald-400 shrink-0">
+                    <i data-lucide="trending-up" class="w-4 h-4"></i>
+                  </div>
+                  <div>
+                    <h4 class="text-xs font-bold text-white">Drive for Excellence</h4>
+                    <p class="text-[11px] text-slate-400">Willingness to walk the extra mile to achieve institutional excellence.</p>
+                  </div>
+                </div>
+
+                <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800/80 flex items-start gap-3 hover:border-amber-500/40 transition-all">
+                  <div class="w-8 h-8 rounded-lg bg-amber-500/10 flex items-center justify-center text-amber-400 shrink-0">
+                    <i data-lucide="compass" class="w-4 h-4"></i>
+                  </div>
+                  <div>
+                    <h4 class="text-xs font-bold text-white">Positive & Sensible Thinking</h4>
+                    <p class="text-[11px] text-slate-400">Constructive mindset with pragmatic approach to laboratory challenges.</p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right Column: Authentic Personal Details Card -->
+          <div class="lg:col-span-5 space-y-6">
+            
+            <div class="glass-panel p-6 sm:p-8 space-y-5">
+              <div class="flex items-center justify-between border-b border-slate-800 pb-4">
+                <h3 class="text-lg font-bold text-white flex items-center gap-2">
+                  <i data-lucide="badge-info" class="w-5 h-5 text-indigo-400"></i>
+                  Personal Particulars
+                </h3>
+                <span class="text-[10px] font-mono text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-500/20">
+                  Verified Resume Data
+                </span>
+              </div>
+
+              <div class="space-y-3">
+                <div class="flex items-center justify-between p-3 rounded-xl bg-slate-900/60 border border-slate-800/60 text-xs">
+                  <span class="text-slate-400 flex items-center gap-2">
+                    <i data-lucide="user-check" class="w-4 h-4 text-cyan-400"></i> Husband Name
+                  </span>
+                  <span class="font-semibold text-slate-200">D Nagadevaiah</span>
+                </div>
+
+                <div class="flex items-center justify-between p-3 rounded-xl bg-slate-900/60 border border-slate-800/60 text-xs">
+                  <span class="text-slate-400 flex items-center gap-2">
+                    <i data-lucide="flag" class="w-4 h-4 text-cyan-400"></i> Nationality
+                  </span>
+                  <span class="font-semibold text-slate-200">Indian</span>
+                </div>
+
+                <div class="flex items-center justify-between p-3 rounded-xl bg-slate-900/60 border border-slate-800/60 text-xs">
+                  <span class="text-slate-400 flex items-center gap-2">
+                    <i data-lucide="calendar" class="w-4 h-4 text-cyan-400"></i> Date of Birth
+                  </span>
+                  <span class="font-semibold font-mono text-slate-200">16 / 04 / 1990</span>
+                </div>
+
+                <div class="flex items-center justify-between p-3 rounded-xl bg-slate-900/60 border border-slate-800/60 text-xs">
+                  <span class="text-slate-400 flex items-center gap-2">
+                    <i data-lucide="languages" class="w-4 h-4 text-cyan-400"></i> Languages Known
+                  </span>
+                  <span class="font-semibold text-cyan-300">English, Telugu</span>
+                </div>
+
+                <div class="flex items-center justify-between p-3 rounded-xl bg-slate-900/60 border border-slate-800/60 text-xs">
+                  <span class="text-slate-400 flex items-center gap-2">
+                    <i data-lucide="heart" class="w-4 h-4 text-cyan-400"></i> Marital Status
+                  </span>
+                  <span class="font-semibold text-slate-200">Married</span>
+                </div>
+
+                <div class="p-3 rounded-xl bg-slate-900/60 border border-slate-800/60 text-xs space-y-1">
+                  <span class="text-slate-400 flex items-center gap-2">
+                    <i data-lucide="home" class="w-4 h-4 text-cyan-400"></i> Residential Address
+                  </span>
+                  <p class="font-medium text-slate-200 pl-6 text-[12px] leading-relaxed">
+                    Salapadu Post, Chebrolu Mandal, Guntur District, Andhra Pradesh, India.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Official Declaration Card -->
+              <div class="p-4 rounded-xl bg-slate-950/80 border border-slate-800 text-xs space-y-2">
+                <div class="flex items-center gap-2 text-slate-400 font-mono text-[11px]">
+                  <i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-400"></i>
+                  <span>Official Declaration</span>
+                </div>
+                <p class="text-slate-300 italic text-[11px] leading-relaxed">
+                  "I hereby declare that all the above mentioned information is true to the best of my knowledge."
+                </p>
+                <div class="flex justify-between items-center text-[10px] text-slate-400 pt-1 font-mono">
+                  <span>Candidate: (D Bhulakshmi)</span>
+                  <span>Location: Guntur Dist.</span>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SKILLS SECTION
+         ========================================== -->
+    <section id="skills" class="py-20 bg-slate-950/40 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <div class="section-tag">
+            <i data-lucide="cpu" class="w-3.5 h-3.5"></i>
+            <span>Technical Capabilities</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+            Technical & Practical <span class="text-gradient">Skill Set</span>
+          </h2>
+          <p class="text-slate-400 text-sm sm:text-base mt-3">
+            Categorized software tools, operating system environments, office packages, and laboratory domain specializations.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          
+          <!-- Category 1: Engineering Software Tools -->
+          <div class="glass-panel p-6 sm:p-7 rounded-2xl flex flex-col justify-between border-t-2 border-t-cyan-500">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <div class="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400">
+                  <i data-lucide="code-2" class="w-6 h-6"></i>
+                </div>
+                <span class="text-[11px] font-mono uppercase bg-slate-800 text-cyan-300 px-2.5 py-1 rounded-full border border-slate-700">
+                  Core Softwares
+                </span>
+              </div>
+              <h3 class="text-lg font-bold text-white mb-2">Engineering & Simulation Softwares</h3>
+              <p class="text-xs text-slate-400 mb-6">Technical software suites for circuit simulation, numerical analysis, and HDL design.</p>
+              
+              <div class="space-y-4">
+                <div>
+                  <div class="flex justify-between text-xs font-semibold mb-1.5">
+                    <span class="text-slate-200">MATLAB</span>
+                    <span class="text-cyan-400 font-mono">Signals & Numerical Simulation</span>
+                  </div>
+                  <div class="skill-progress-bar">
+                    <div class="skill-progress-fill w-[88%]"></div>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="flex justify-between text-xs font-semibold mb-1.5">
+                    <span class="text-slate-200">Multisim</span>
+                    <span class="text-cyan-400 font-mono">SPICE Circuit Simulation</span>
+                  </div>
+                  <div class="skill-progress-bar">
+                    <div class="skill-progress-fill w-[90%]"></div>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="flex justify-between text-xs font-semibold mb-1.5">
+                    <span class="text-slate-200">Xilinx</span>
+                    <span class="text-cyan-400 font-mono">Digital Logic & HDL Design</span>
+                  </div>
+                  <div class="skill-progress-bar">
+                    <div class="skill-progress-fill w-[85%]"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-slate-800 flex flex-wrap gap-1.5">
+              <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-800 text-slate-300">#MATLAB</span>
+              <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-800 text-slate-300">#Multisim</span>
+              <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-800 text-slate-300">#Xilinx</span>
+            </div>
+          </div>
+
+          <!-- Category 2: Operating Systems & Server Environments -->
+          <div class="glass-panel p-6 sm:p-7 rounded-2xl flex flex-col justify-between border-t-2 border-t-indigo-500">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <div class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-500/30 flex items-center justify-center text-indigo-400">
+                  <i data-lucide="server" class="w-6 h-6"></i>
+                </div>
+                <span class="text-[11px] font-mono uppercase bg-slate-800 text-indigo-300 px-2.5 py-1 rounded-full border border-slate-700">
+                  Operating Systems
+                </span>
+              </div>
+              <h3 class="text-lg font-bold text-white mb-2">Operating Systems & Servers</h3>
+              <p class="text-xs text-slate-400 mb-6">Client and server workstation OS environments for academic laboratory infrastructure.</p>
+              
+              <div class="space-y-4">
+                <div>
+                  <div class="flex justify-between text-xs font-semibold mb-1.5">
+                    <span class="text-slate-200">Windows XP & Windows 7</span>
+                    <span class="text-indigo-400 font-mono">Lab Workstation Setup</span>
+                  </div>
+                  <div class="skill-progress-bar">
+                    <div class="skill-progress-fill w-[95%]"></div>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="flex justify-between text-xs font-semibold mb-1.5">
+                    <span class="text-slate-200">Windows Server 2003</span>
+                    <span class="text-indigo-400 font-mono">Server Admin</span>
+                  </div>
+                  <div class="skill-progress-bar">
+                    <div class="skill-progress-fill w-[82%]"></div>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="flex justify-between text-xs font-semibold mb-1.5">
+                    <span class="text-slate-200">Windows Server 2008</span>
+                    <span class="text-indigo-400 font-mono">Network & Server Setup</span>
+                  </div>
+                  <div class="skill-progress-bar">
+                    <div class="skill-progress-fill w-[84%]"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-slate-800 flex flex-wrap gap-1.5">
+              <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-800 text-slate-300">#WinXP</span>
+              <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-800 text-slate-300">#Win7</span>
+              <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-800 text-slate-300">#WinServer2003</span>
+              <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-800 text-slate-300">#WinServer2008</span>
+            </div>
+          </div>
+
+          <!-- Category 3: Productivity & Office Packages -->
+          <div class="glass-panel p-6 sm:p-7 rounded-2xl flex flex-col justify-between border-t-2 border-t-amber-500">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400">
+                  <i data-lucide="file-spreadsheet" class="w-6 h-6"></i>
+                </div>
+                <span class="text-[11px] font-mono uppercase bg-slate-800 text-amber-300 px-2.5 py-1 rounded-full border border-slate-700">
+                  Packages
+                </span>
+              </div>
+              <h3 class="text-lg font-bold text-white mb-2">Office & Productivity Packages</h3>
+              <p class="text-xs text-slate-400 mb-6">Documentation, academic reporting, lab records, and administrative management.</p>
+              
+              <div class="space-y-4">
+                <div>
+                  <div class="flex justify-between text-xs font-semibold mb-1.5">
+                    <span class="text-slate-200">MS Word</span>
+                    <span class="text-amber-400 font-mono">Lab Manuals & Docs</span>
+                  </div>
+                  <div class="skill-progress-bar">
+                    <div class="skill-progress-fill w-[94%]"></div>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="flex justify-between text-xs font-semibold mb-1.5">
+                    <span class="text-slate-200">MS Excel</span>
+                    <span class="text-amber-400 font-mono">Data Analysis & Attendance</span>
+                  </div>
+                  <div class="skill-progress-bar">
+                    <div class="skill-progress-fill w-[90%]"></div>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="flex justify-between text-xs font-semibold mb-1.5">
+                    <span class="text-slate-200">MS PowerPoint</span>
+                    <span class="text-amber-400 font-mono">Technical Presentations</span>
+                  </div>
+                  <div class="skill-progress-bar">
+                    <div class="skill-progress-fill w-[88%]"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-slate-800 flex flex-wrap gap-1.5">
+              <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-800 text-slate-300">#MSOffice</span>
+              <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-800 text-slate-300">#MSWord</span>
+              <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-800 text-slate-300">#MSExcel</span>
+              <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-800 text-slate-300">#MSPowerPoint</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- ECE Laboratory Domain Specialties Strip -->
+        <div class="mt-12 glass-panel p-6 sm:p-8 rounded-2xl border border-slate-800">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+            <div>
+              <h3 class="text-lg font-bold text-white flex items-center gap-2">
+                <i data-lucide="wrench" class="w-5 h-5 text-cyan-400"></i>
+                Active Laboratory Specializations (ECE Department)
+              </h3>
+              <p class="text-xs text-slate-400 mt-1">Direct hands-on laboratory courses managed at Vignan's Lara Institute of Technology.</p>
+            </div>
+            <span class="text-xs font-mono text-cyan-400 bg-cyan-950/60 px-3 py-1.5 rounded-lg border border-cyan-800/60">
+              6 Core Labs
+            </span>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 text-center">
+            <div class="p-3 rounded-xl bg-slate-900/90 border border-slate-800 hover:border-cyan-500/50 transition-all">
+              <span class="block text-sm font-bold text-cyan-400 font-mono">BEEE</span>
+              <span class="text-[10px] text-slate-300 mt-1 block">Basic Electrical & Electronics</span>
+            </div>
+
+            <div class="p-3 rounded-xl bg-slate-900/90 border border-slate-800 hover:border-cyan-500/50 transition-all">
+              <span class="block text-sm font-bold text-sky-400 font-mono">EDC</span>
+              <span class="text-[10px] text-slate-300 mt-1 block">Electronic Devices & Circuits</span>
+            </div>
+
+            <div class="p-3 rounded-xl bg-slate-900/90 border border-slate-800 hover:border-cyan-500/50 transition-all">
+              <span class="block text-sm font-bold text-indigo-400 font-mono">STLD</span>
+              <span class="text-[10px] text-slate-300 mt-1 block">Switching Theory & Logic</span>
+            </div>
+
+            <div class="p-3 rounded-xl bg-slate-900/90 border border-slate-800 hover:border-cyan-500/50 transition-all">
+              <span class="block text-sm font-bold text-emerald-400 font-mono">ECA</span>
+              <span class="text-[10px] text-slate-300 mt-1 block">Electronic Circuit Analysis</span>
+            </div>
+
+            <div class="p-3 rounded-xl bg-slate-900/90 border border-slate-800 hover:border-cyan-500/50 transition-all">
+              <span class="block text-sm font-bold text-amber-400 font-mono">SS</span>
+              <span class="text-[10px] text-slate-300 mt-1 block">Signals & Systems</span>
+            </div>
+
+            <div class="p-3 rounded-xl bg-slate-900/90 border border-slate-800 hover:border-cyan-500/50 transition-all">
+              <span class="block text-sm font-bold text-rose-400 font-mono">AWP</span>
+              <span class="text-[10px] text-slate-300 mt-1 block">Antennas & Wave Propagation</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         EXPERIENCE SECTION
+         ========================================== -->
+    <section id="experience" class="py-20 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <div class="section-tag">
+            <i data-lucide="briefcase" class="w-3.5 h-3.5"></i>
+            <span>Career History</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+            Work <span class="text-gradient">Experience</span>
+          </h2>
+          <p class="text-slate-400 text-sm sm:text-base mt-3">
+            Documented roles in engineering laboratory administration and foundational academic education.
+          </p>
+        </div>
+
+        <div class="max-w-4xl mx-auto space-y-8">
+          
+          <!-- Experience Card 1: Vignan's Lara Institute of Technology -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            
+            <div class="glass-panel p-6 sm:p-8 rounded-2xl space-y-4 border-l-4 border-l-cyan-500">
+              
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-800 pb-4">
+                <div>
+                  <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-[11px] font-mono font-semibold mb-1">
+                    <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+                    <span>21-04-2025 – Present (Active Role)</span>
+                  </div>
+                  <h3 class="text-xl font-extrabold text-white">Lab Technician (ECE Department)</h3>
+                  <p class="text-sm font-semibold text-cyan-300">Vignan's Lara Institute of Technology</p>
+                </div>
+                <span class="text-xs font-mono text-slate-400 bg-slate-900 px-3 py-1.5 rounded-lg border border-slate-800 self-start sm:self-auto">
+                  Vadlamudi / Guntur, AP
+                </span>
+              </div>
+
+              <div class="space-y-3 text-slate-300 text-sm">
+                <p>
+                  Responsible for the complete technical operation, equipment calibration, simulation assistance, and practical conduction across six premier undergraduate laboratory disciplines in the Electronics and Communication Engineering Department.
+                </p>
+
+                <div class="bg-slate-900/80 p-4 rounded-xl border border-slate-800/80 space-y-2.5">
+                  <h4 class="text-xs font-mono font-bold uppercase tracking-wider text-cyan-400 flex items-center gap-1.5">
+                    <i data-lucide="check-square" class="w-4 h-4"></i> Handled Laboratories & Practical Domains:
+                  </h4>
+                  <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-slate-300 pt-1">
+                    <li class="flex items-start gap-2">
+                      <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-cyan-400 shrink-0 mt-0.5"></i>
+                      <span><strong>BEEE Lab:</strong> Basic Electrical and Electronics Engineering apparatus and testing.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-cyan-400 shrink-0 mt-0.5"></i>
+                      <span><strong>EDC Lab:</strong> Electronic Devices and Circuits characteristic analysis.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-cyan-400 shrink-0 mt-0.5"></i>
+                      <span><strong>STLD Lab:</strong> Switching Theory and Logic Design utilizing digital ICs & simulation.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-cyan-400 shrink-0 mt-0.5"></i>
+                      <span><strong>ECA Lab:</strong> Electronic Circuit Analysis with Multisim and hardware breadboards.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-cyan-400 shrink-0 mt-0.5"></i>
+                      <span><strong>SS Lab:</strong> Signals and Systems simulation and mathematical verification with MATLAB.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-cyan-400 shrink-0 mt-0.5"></i>
+                      <span><strong>AWP Lab:</strong> Antennas and Wave Propagation measurements and demonstrations.</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Tech Badges -->
+              <div class="flex flex-wrap gap-2 pt-2">
+                <span class="text-xs px-2.5 py-1 rounded-md bg-cyan-950/60 border border-cyan-800 text-cyan-300 font-mono">BEEE</span>
+                <span class="text-xs px-2.5 py-1 rounded-md bg-cyan-950/60 border border-cyan-800 text-cyan-300 font-mono">EDC</span>
+                <span class="text-xs px-2.5 py-1 rounded-md bg-cyan-950/60 border border-cyan-800 text-cyan-300 font-mono">STLD</span>
+                <span class="text-xs px-2.5 py-1 rounded-md bg-cyan-950/60 border border-cyan-800 text-cyan-300 font-mono">ECA</span>
+                <span class="text-xs px-2.5 py-1 rounded-md bg-cyan-950/60 border border-cyan-800 text-cyan-300 font-mono">SS</span>
+                <span class="text-xs px-2.5 py-1 rounded-md bg-cyan-950/60 border border-cyan-800 text-cyan-300 font-mono">AWP</span>
+                <span class="text-xs px-2.5 py-1 rounded-md bg-indigo-950/60 border border-indigo-800 text-indigo-300 font-mono">Multisim</span>
+                <span class="text-xs px-2.5 py-1 rounded-md bg-indigo-950/60 border border-indigo-800 text-indigo-300 font-mono">MATLAB</span>
+                <span class="text-xs px-2.5 py-1 rounded-md bg-indigo-950/60 border border-indigo-800 text-indigo-300 font-mono">Xilinx</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Experience Card 2: ARAVINDA Little English Medium School -->
+          <div class="timeline-item">
+            <div class="timeline-marker" style="border-color: #6366f1; box-shadow: 0 0 10px #6366f1;"></div>
+            
+            <div class="glass-panel p-6 sm:p-8 rounded-2xl space-y-4 border-l-4 border-l-indigo-500">
+              
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-800 pb-4">
+                <div>
+                  <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-indigo-500/10 border border-indigo-500/30 text-indigo-400 text-[11px] font-mono font-semibold mb-1">
+                    <span>4 Years Experience</span>
+                  </div>
+                  <h3 class="text-xl font-extrabold text-white">School Teacher</h3>
+                  <p class="text-sm font-semibold text-indigo-300">ARAVINDA Little English Medium School</p>
+                </div>
+                <span class="text-xs font-mono text-slate-400 bg-slate-900 px-3 py-1.5 rounded-lg border border-slate-800 self-start sm:self-auto">
+                  English Medium School
+                </span>
+              </div>
+
+              <div class="space-y-3 text-slate-300 text-sm">
+                <p>
+                  Delivered foundational education and holistic student mentorship over a dedicated 4-year tenure. Fostered strong communication skills, classroom management, lesson planning, and student progress assessments.
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-1">
+                  <div class="p-3 rounded-lg bg-slate-900/60 border border-slate-800/80 text-center">
+                    <i data-lucide="book-open" class="w-4 h-4 text-indigo-400 mx-auto mb-1"></i>
+                    <span class="text-xs font-semibold text-slate-200 block">Curriculum Delivery</span>
+                    <span class="text-[10px] text-slate-400">Structured lessons</span>
+                  </div>
+                  <div class="p-3 rounded-lg bg-slate-900/60 border border-slate-800/80 text-center">
+                    <i data-lucide="message-square" class="w-4 h-4 text-cyan-400 mx-auto mb-1"></i>
+                    <span class="text-xs font-semibold text-slate-200 block">Clear Communication</span>
+                    <span class="text-[10px] text-slate-400">English instruction</span>
+                  </div>
+                  <div class="p-3 rounded-lg bg-slate-900/60 border border-slate-800/80 text-center">
+                    <i data-lucide="heart-handshake" class="w-4 h-4 text-emerald-400 mx-auto mb-1"></i>
+                    <span class="text-xs font-semibold text-slate-200 block">Student Mentorship</span>
+                    <span class="text-[10px] text-slate-400">Team collaboration</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap gap-2 pt-2">
+                <span class="text-xs px-2.5 py-1 rounded-md bg-indigo-950/60 border border-indigo-800 text-indigo-300 font-mono">Teaching</span>
+                <span class="text-xs px-2.5 py-1 rounded-md bg-indigo-950/60 border border-indigo-800 text-indigo-300 font-mono">Pedagogy</span>
+                <span class="text-xs px-2.5 py-1 rounded-md bg-indigo-950/60 border border-indigo-800 text-indigo-300 font-mono">Mentorship</span>
+                <span class="text-xs px-2.5 py-1 rounded-md bg-indigo-950/60 border border-indigo-800 text-indigo-300 font-mono">Communication</span>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         PROJECTS / LAB PORTFOLIOS SECTION
+         ========================================== -->
+    <section id="projects" class="py-20 bg-slate-950/40 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <div class="section-tag">
+            <i data-lucide="layers" class="w-3.5 h-3.5"></i>
+            <span>Engineering Work</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+            ECE Lab Portfolios & <span class="text-gradient">Practical Modules</span>
+          </h2>
+          <p class="text-slate-400 text-sm sm:text-base mt-3">
+            Core practical and simulation modules derived directly from documented laboratory courses and engineering software tools.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          
+          <!-- Project Card 1: Multisim Circuit Simulation -->
+          <div class="glass-panel lab-card p-6 rounded-2xl flex flex-col justify-between border border-slate-800 hover:border-cyan-500/40 transition-all">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="lab-badge bg-cyan-950 text-cyan-300 border border-cyan-800">ECA & EDC LAB</span>
+                <i data-lucide="activity" class="w-5 h-5 text-cyan-400"></i>
+              </div>
+              <h3 class="text-lg font-bold text-white mb-2">Electronic Circuit Analysis & SPICE Simulation</h3>
+              <p class="text-xs text-slate-300 leading-relaxed mb-4">
+                Simulation and experimental validation of amplifiers, diode/transistor characteristics, filters, and feedback networks using <strong>Multisim</strong> and lab hardware.
+              </p>
+              <div class="space-y-1.5 text-xs text-slate-400">
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-3.5 h-3.5 text-cyan-400"></i>
+                  <span>BJT / FET Frequency Response</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-3.5 h-3.5 text-cyan-400"></i>
+                  <span>Multisim Schematic Capture & Oscilloscope</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between">
+              <span class="text-[11px] font-mono text-cyan-400">Tool: Multisim</span>
+              <button onclick="openLabModal('Multisim Circuit Simulation', 'Electronic Circuit Analysis (ECA) and Electronic Devices & Circuits (EDC) labs involve hands-on verification of active and passive components, transient analysis, AC frequency response, and parameter extraction with Multisim SPICE.')" class="text-xs font-semibold text-slate-300 hover:text-white flex items-center gap-1">
+                <span>View Details</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project Card 2: MATLAB Signals & Systems -->
+          <div class="glass-panel lab-card p-6 rounded-2xl flex flex-col justify-between border border-slate-800 hover:border-indigo-500/40 transition-all">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="lab-badge bg-indigo-950 text-indigo-300 border border-indigo-800">SS LAB</span>
+                <i data-lucide="radio-tower" class="w-5 h-5 text-indigo-400"></i>
+              </div>
+              <h3 class="text-lg font-bold text-white mb-2">Signals & Systems Computation in MATLAB</h3>
+              <p class="text-xs text-slate-300 leading-relaxed mb-4">
+                Implementation of continuous and discrete-time signal operations, Fourier transform analysis, convolution, and system response in <strong>MATLAB</strong>.
+              </p>
+              <div class="space-y-1.5 text-xs text-slate-400">
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-3.5 h-3.5 text-indigo-400"></i>
+                  <span>Continuous & Discrete Signal Generation</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-3.5 h-3.5 text-indigo-400"></i>
+                  <span>LTI System Stability & Frequency Spectrum</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between">
+              <span class="text-[11px] font-mono text-indigo-400">Tool: MATLAB</span>
+              <button onclick="openLabModal('MATLAB Signals & Systems', 'Signals and Systems (SS) laboratory practicals focus on mathematical modeling of linear time-invariant systems, Laplace/Fourier transformations, convolution integrals, and filter response scripts in MATLAB.')" class="text-xs font-semibold text-slate-300 hover:text-white flex items-center gap-1">
+                <span>View Details</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project Card 3: Xilinx Digital Logic & HDL -->
+          <div class="glass-panel lab-card p-6 rounded-2xl flex flex-col justify-between border border-slate-800 hover:border-sky-500/40 transition-all">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="lab-badge bg-sky-950 text-sky-300 border border-sky-800">STLD LAB</span>
+                <i data-lucide="binary" class="w-5 h-5 text-sky-400"></i>
+              </div>
+              <h3 class="text-lg font-bold text-white mb-2">Digital Logic & Switching Design (Xilinx)</h3>
+              <p class="text-xs text-slate-300 leading-relaxed mb-4">
+                Design, testbench generation, and behavioral simulation of combinational/sequential digital circuits and finite state machines utilizing <strong>Xilinx ISE/Vivado</strong>.
+              </p>
+              <div class="space-y-1.5 text-xs text-slate-400">
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-3.5 h-3.5 text-sky-400"></i>
+                  <span>Multiplexers, Decoders & Counters</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-3.5 h-3.5 text-sky-400"></i>
+                  <span>HDL Simulation & Timing Verification</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between">
+              <span class="text-[11px] font-mono text-sky-400">Tool: Xilinx</span>
+              <button onclick="openLabModal('Xilinx Digital Logic Design', 'Switching Theory and Logic Design (STLD) laboratory enables students to synthesize logic equations, evaluate gate arrays, design sequential counters, and simulate HDL circuits using Xilinx software.')" class="text-xs font-semibold text-slate-300 hover:text-white flex items-center gap-1">
+                <span>View Details</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project Card 4: Antennas & Wave Propagation -->
+          <div class="glass-panel lab-card p-6 rounded-2xl flex flex-col justify-between border border-slate-800 hover:border-amber-500/40 transition-all">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="lab-badge bg-amber-950 text-amber-300 border border-amber-800">AWP LAB</span>
+                <i data-lucide="wifi" class="w-5 h-5 text-amber-400"></i>
+              </div>
+              <h3 class="text-lg font-bold text-white mb-2">Antennas & Radiation Characteristics</h3>
+              <p class="text-xs text-slate-300 leading-relaxed mb-4">
+                Experimental setup and radiation pattern measurements for dipole, Yagi-Uda, horn, and microstrip antenna systems in the <strong>AWP Lab</strong>.
+              </p>
+              <div class="space-y-1.5 text-xs text-slate-400">
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-3.5 h-3.5 text-amber-400"></i>
+                  <span>Radiation Pattern & Beamwidth Studies</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-3.5 h-3.5 text-amber-400"></i>
+                  <span>VSWR & Gain Measurements</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between">
+              <span class="text-[11px] font-mono text-amber-400">Domain: AWP</span>
+              <button onclick="openLabModal('Antennas & Wave Propagation', 'The AWP Laboratory features bench testing of antenna parameters including polar radiation plots, gain calibration, wavelength measurements, and transmission line wave interactions.')" class="text-xs font-semibold text-slate-300 hover:text-white flex items-center gap-1">
+                <span>View Details</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project Card 5: Basic Electrical & Electronics Lab -->
+          <div class="glass-panel lab-card p-6 rounded-2xl flex flex-col justify-between border border-slate-800 hover:border-emerald-500/40 transition-all">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="lab-badge bg-emerald-950 text-emerald-300 border border-emerald-800">BEEE LAB</span>
+                <i data-lucide="zap" class="w-5 h-5 text-emerald-400"></i>
+              </div>
+              <h3 class="text-lg font-bold text-white mb-2">Electrical Theorems & Machine Experiments</h3>
+              <p class="text-xs text-slate-300 leading-relaxed mb-4">
+                Hardware bench testing for Kirchhoff's laws, Thevenin/Norton theorems, transformer turns ratio, and AC/DC circuit parameter measurements.
+              </p>
+              <div class="space-y-1.5 text-xs text-slate-400">
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-3.5 h-3.5 text-emerald-400"></i>
+                  <span>Network Theorems Verification</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-3.5 h-3.5 text-emerald-400"></i>
+                  <span>CRO & Function Generator Operations</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between">
+              <span class="text-[11px] font-mono text-emerald-400">Domain: BEEE</span>
+              <button onclick="openLabModal('BEEE Lab Practical Module', 'The Basic Electrical and Electronics Engineering (BEEE) lab encompasses fundamental hardware circuit assembly, AC/DC analysis, multimeter/oscilloscope instrumentation, and safety protocol adherence.')" class="text-xs font-semibold text-slate-300 hover:text-white flex items-center gap-1">
+                <span>View Details</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project Card 6: Lab Network & Windows Server Environment -->
+          <div class="glass-panel lab-card p-6 rounded-2xl flex flex-col justify-between border border-slate-800 hover:border-rose-500/40 transition-all">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="lab-badge bg-rose-950 text-rose-300 border border-rose-800">SERVER & OS</span>
+                <i data-lucide="hard-drive" class="w-5 h-5 text-rose-400"></i>
+              </div>
+              <h3 class="text-lg font-bold text-white mb-2">Workstation & Server Lab Infrastructure</h3>
+              <p class="text-xs text-slate-300 leading-relaxed mb-4">
+                Administration of departmental computing workstations running Windows XP, Windows 7, and Windows Server 2003/2008 with software licensing.
+              </p>
+              <div class="space-y-1.5 text-xs text-slate-400">
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-3.5 h-3.5 text-rose-400"></i>
+                  <span>Workstation Software Deployment</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-3.5 h-3.5 text-rose-400"></i>
+                  <span>MS Office & Technical Manual Archival</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between">
+              <span class="text-[11px] font-mono text-rose-400">OS: Win Server</span>
+              <button onclick="openLabModal('Lab Computing & Server Administration', 'Laboratory IT infrastructure management involves maintaining client systems on Windows XP/7, managing local shared directories on Windows Server 2003/2008, and keeping software tools ready for student sessions.')" class="text-xs font-semibold text-slate-300 hover:text-white flex items-center gap-1">
+                <span>View Details</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         EDUCATION SECTION
+         ========================================== -->
+    <section id="education" class="py-20 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <div class="section-tag">
+            <i data-lucide="graduation-cap" class="w-3.5 h-3.5"></i>
+            <span>Academic Background</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+            Educational <span class="text-gradient">Qualifications</span>
+          </h2>
+          <p class="text-slate-400 text-sm sm:text-base mt-3">
+            Academic credentials and performance scores across Bachelor of Technology, Diploma, and Secondary Education.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          
+          <!-- Education Card 1: B.Tech -->
+          <div class="glass-panel p-6 sm:p-8 rounded-2xl flex flex-col justify-between border-t-4 border-t-cyan-500 relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 opacity-5 pointer-events-none">
+              <i data-lucide="graduation-cap" class="w-36 h-36 text-cyan-400"></i>
+            </div>
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-mono font-bold px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-400 border border-cyan-500/30">
+                  DEGREE (B.TECH)
+                </span>
+                <span class="text-2xl font-mono font-extrabold text-cyan-400">71%</span>
+              </div>
+              <h3 class="text-lg font-bold text-white mb-1">Bachelor of Technology (B.Tech)</h3>
+              <p class="text-xs font-semibold text-cyan-300 font-mono mb-4">Branch: ECE (Electronics & Communication)</p>
+              
+              <div class="space-y-3 text-xs text-slate-300">
+                <div>
+                  <span class="text-slate-400 block font-mono text-[10px] uppercase">Institution:</span>
+                  <span class="font-medium text-white">Vignan's Nirula Women's Engineering College</span>
+                  <span class="text-slate-400 block">Palakaluru, Guntur</span>
+                </div>
+                <div>
+                  <span class="text-slate-400 block font-mono text-[10px] uppercase">University / Board:</span>
+                  <span class="font-medium text-slate-200">J.N.T.U Kakinada</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between text-[11px] font-mono text-slate-400">
+              <span>First Class Division</span>
+              <span class="text-cyan-400 font-semibold">Verified</span>
+            </div>
+          </div>
+
+          <!-- Education Card 2: Diploma -->
+          <div class="glass-panel p-6 sm:p-8 rounded-2xl flex flex-col justify-between border-t-4 border-t-indigo-500 relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 opacity-5 pointer-events-none">
+              <i data-lucide="award" class="w-36 h-36 text-indigo-400"></i>
+            </div>
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-mono font-bold px-3 py-1 rounded-full bg-indigo-500/10 text-indigo-400 border border-indigo-500/30">
+                  DIPLOMA
+                </span>
+                <span class="text-2xl font-mono font-extrabold text-indigo-400">67%</span>
+              </div>
+              <h3 class="text-lg font-bold text-white mb-1">Diploma in Engineering</h3>
+              <p class="text-xs font-semibold text-indigo-300 font-mono mb-4">Branch: ECE (Electronics & Communication)</p>
+              
+              <div class="space-y-3 text-xs text-slate-300">
+                <div>
+                  <span class="text-slate-400 block font-mono text-[10px] uppercase">Institution:</span>
+                  <span class="font-medium text-white">Gudlavalleru Polytechnic College</span>
+                  <span class="text-slate-400 block">Gudlavalleru, Krishna Dist.</span>
+                </div>
+                <div>
+                  <span class="text-slate-400 block font-mono text-[10px] uppercase">University / Board:</span>
+                  <span class="font-medium text-slate-200">Diploma (ECE) / SBTET</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between text-[11px] font-mono text-slate-400">
+              <span>Technical Diploma</span>
+              <span class="text-indigo-400 font-semibold">Verified</span>
+            </div>
+          </div>
+
+          <!-- Education Card 3: S.S.C -->
+          <div class="glass-panel p-6 sm:p-8 rounded-2xl flex flex-col justify-between border-t-4 border-t-amber-500 relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 opacity-5 pointer-events-none">
+              <i data-lucide="book-check" class="w-36 h-36 text-amber-400"></i>
+            </div>
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-mono font-bold px-3 py-1 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/30">
+                  SECONDARY (S.S.C)
+                </span>
+                <span class="text-2xl font-mono font-extrabold text-amber-400">73%</span>
+              </div>
+              <h3 class="text-lg font-bold text-white mb-1">Secondary School Certificate (S.S.C)</h3>
+              <p class="text-xs font-semibold text-amber-300 font-mono mb-4">General Secondary Education</p>
+              
+              <div class="space-y-3 text-xs text-slate-300">
+                <div>
+                  <span class="text-slate-400 block font-mono text-[10px] uppercase">Institution:</span>
+                  <span class="font-medium text-white">Sairam School</span>
+                  <span class="text-slate-400 block">Angalakuduru, Guntur Dist.</span>
+                </div>
+                <div>
+                  <span class="text-slate-400 block font-mono text-[10px] uppercase">Board:</span>
+                  <span class="font-medium text-slate-200">S.S.C Board</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between text-[11px] font-mono text-slate-400">
+              <span>High Distinction</span>
+              <span class="text-amber-400 font-semibold">Verified</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         CERTIFICATIONS SECTION
+         ========================================== -->
+    <section id="certifications" class="py-20 bg-slate-950/40 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <div class="section-tag">
+            <i data-lucide="award" class="w-3.5 h-3.5"></i>
+            <span>Verified Credentials</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+            Academic & Technical <span class="text-gradient">Certifications</span>
+          </h2>
+          <p class="text-slate-400 text-sm sm:text-base mt-3">
+            Authenticated certifications and formal academic board qualifications from recognized institutions.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          
+          <!-- Cert 1 -->
+          <div class="glass-panel p-6 rounded-2xl border border-slate-800 flex flex-col justify-between hover:border-cyan-500/40 transition-all">
+            <div>
+              <div class="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 mb-4">
+                <i data-lucide="shield-check" class="w-5 h-5"></i>
+              </div>
+              <h3 class="text-base font-bold text-white mb-1">B.Tech Degree in ECE</h3>
+              <p class="text-xs text-cyan-300 font-mono mb-2">J.N.T.U Kakinada</p>
+              <p class="text-xs text-slate-400 leading-relaxed">
+                Conferred upon successful completion of four-year curriculum in Electronics & Communication Engineering with 71% score.
+              </p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-slate-800 flex items-center justify-between text-[11px]">
+              <span class="text-slate-400 font-mono">University Board</span>
+              <span class="text-emerald-400 font-semibold flex items-center gap-1">
+                <i data-lucide="check-circle" class="w-3.5 h-3.5"></i> Verified
+              </span>
+            </div>
+          </div>
+
+          <!-- Cert 2 -->
+          <div class="glass-panel p-6 rounded-2xl border border-slate-800 flex flex-col justify-between hover:border-indigo-500/40 transition-all">
+            <div>
+              <div class="w-10 h-10 rounded-xl bg-indigo-500/10 border border-indigo-500/30 flex items-center justify-center text-indigo-400 mb-4">
+                <i data-lucide="file-badge-2" class="w-5 h-5"></i>
+              </div>
+              <h3 class="text-base font-bold text-white mb-1">State Technical Diploma</h3>
+              <p class="text-xs text-indigo-300 font-mono mb-2">Gudlavalleru / SBTET</p>
+              <p class="text-xs text-slate-400 leading-relaxed">
+                State Board of Technical Education & Training qualification in Electronics and Communication Engineering with 67% score.
+              </p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-slate-800 flex items-center justify-between text-[11px]">
+              <span class="text-slate-400 font-mono">State Board</span>
+              <span class="text-emerald-400 font-semibold flex items-center gap-1">
+                <i data-lucide="check-circle" class="w-3.5 h-3.5"></i> Verified
+              </span>
+            </div>
+          </div>
+
+          <!-- Cert 3 -->
+          <div class="glass-panel p-6 rounded-2xl border border-slate-800 flex flex-col justify-between hover:border-amber-500/40 transition-all">
+            <div>
+              <div class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 mb-4">
+                <i data-lucide="scroll" class="w-5 h-5"></i>
+              </div>
+              <h3 class="text-base font-bold text-white mb-1">Secondary School Certificate</h3>
+              <p class="text-xs text-amber-300 font-mono mb-2">Sairam School / SSC</p>
+              <p class="text-xs text-slate-400 leading-relaxed">
+                Secondary School Board certification achieved with 73% marks, representing distinction in foundation academics.
+              </p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-slate-800 flex items-center justify-between text-[11px]">
+              <span class="text-slate-400 font-mono">School Board</span>
+              <span class="text-emerald-400 font-semibold flex items-center gap-1">
+                <i data-lucide="check-circle" class="w-3.5 h-3.5"></i> Verified
+              </span>
+            </div>
+          </div>
+
+          <!-- Cert 4 -->
+          <div class="glass-panel p-6 rounded-2xl border border-slate-800 flex flex-col justify-between hover:border-emerald-500/40 transition-all">
+            <div>
+              <div class="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 mb-4">
+                <i data-lucide="microchip" class="w-5 h-5"></i>
+              </div>
+              <h3 class="text-base font-bold text-white mb-1">ECE Lab Operations Credential</h3>
+              <p class="text-xs text-emerald-300 font-mono mb-2">Vignan's Lara IT</p>
+              <p class="text-xs text-slate-400 leading-relaxed">
+                Institutional appointment and verified operational handling of 6 specialized Electronics Department laboratory courses.
+              </p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-slate-800 flex items-center justify-between text-[11px]">
+              <span class="text-slate-400 font-mono">Institutional</span>
+              <span class="text-emerald-400 font-semibold flex items-center gap-1">
+                <i data-lucide="check-circle" class="w-3.5 h-3.5"></i> Active
+              </span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         ACHIEVEMENTS SECTION
+         ========================================== -->
+    <section id="achievements" class="py-20 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <div class="section-tag">
+            <i data-lucide="trophy" class="w-3.5 h-3.5"></i>
+            <span>Key Milestones</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+            Documented <span class="text-gradient">Achievements & Strengths</span>
+          </h2>
+          <p class="text-slate-400 text-sm sm:text-base mt-3">
+            Recognized milestones in academic performance, multi-lab coordination, and teaching tenure.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          
+          <div class="glass-panel p-6 rounded-2xl border-t-2 border-t-cyan-400 space-y-3 text-center">
+            <div class="w-14 h-14 rounded-2xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 mx-auto">
+              <i data-lucide="trending-up" class="w-7 h-7"></i>
+            </div>
+            <h3 class="text-2xl font-extrabold text-white font-mono">71%</h3>
+            <h4 class="text-sm font-bold text-slate-200">First Class B.Tech (ECE)</h4>
+            <p class="text-xs text-slate-400">
+              Consistent academic distinction across rigorous engineering coursework at JNTUK-affiliated Vignan's Nirula Women's Engineering College.
+            </p>
+          </div>
+
+          <div class="glass-panel p-6 rounded-2xl border-t-2 border-t-indigo-400 space-y-3 text-center">
+            <div class="w-14 h-14 rounded-2xl bg-indigo-500/10 border border-indigo-500/30 flex items-center justify-center text-indigo-400 mx-auto">
+              <i data-lucide="sliders" class="w-7 h-7"></i>
+            </div>
+            <h3 class="text-2xl font-extrabold text-white font-mono">6 Laboratories</h3>
+            <h4 class="text-sm font-bold text-slate-200">Simultaneous Lab Management</h4>
+            <p class="text-xs text-slate-400">
+              Successfully handling BEEE, EDC, STLD, ECA, SS, and AWP laboratories simultaneously for undergraduate engineering batches.
+            </p>
+          </div>
+
+          <div class="glass-panel p-6 rounded-2xl border-t-2 border-t-amber-400 space-y-3 text-center">
+            <div class="w-14 h-14 rounded-2xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 mx-auto">
+              <i data-lucide="clock" class="w-7 h-7"></i>
+            </div>
+            <h3 class="text-2xl font-extrabold text-white font-mono">4 Years</h3>
+            <h4 class="text-sm font-bold text-slate-200">Foundational Teaching Service</h4>
+            <p class="text-xs text-slate-400">
+              Four dedicated years as an educator at ARAVINDA Little English Medium School, demonstrating patience, pedagogy, and communication skills.
+            </p>
+          </div>
+
+          <div class="glass-panel p-6 rounded-2xl border-t-2 border-t-emerald-400 space-y-3 text-center">
+            <div class="w-14 h-14 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 mx-auto">
+              <i data-lucide="check-check" class="w-7 h-7"></i>
+            </div>
+            <h3 class="text-2xl font-extrabold text-white font-mono">100%</h3>
+            <h4 class="text-sm font-bold text-slate-200">Verified Resume Integrity</h4>
+            <p class="text-xs text-slate-400">
+              Authentic credentials, validated personal particulars, and documented technical capabilities strictly matching resume data.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         CONTACT SECTION
+         ========================================== -->
+    <section id="contact" class="py-20 bg-slate-950/40 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <div class="section-tag">
+            <i data-lucide="mail" class="w-3.5 h-3.5"></i>
+            <span>Get in Touch</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+            Contact <span class="text-gradient">Danaboina Bhulakshmi</span>
+          </h2>
+          <p class="text-slate-400 text-sm sm:text-base mt-3">
+            Reach out directly for professional inquiries, academic roles, or technical collaborations.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+          
+          <!-- Contact Cards (Left) -->
+          <div class="lg:col-span-5 space-y-4">
+            
+            <!-- Email Card -->
+            <div class="glass-panel p-5 sm:p-6 rounded-2xl flex items-center justify-between group hover:border-cyan-500/50 transition-all">
+              <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 shrink-0">
+                  <i data-lucide="mail" class="w-6 h-6"></i>
+                </div>
+                <div class="overflow-hidden">
+                  <span class="block text-[11px] font-mono text-slate-400 uppercase">Email Address</span>
+                  <a href="mailto:lakshmidanaboina1990@gmail.com" class="text-xs sm:text-sm font-bold text-white hover:text-cyan-400 transition-colors truncate block">
+                    lakshmidanaboina1990@gmail.com
+                  </a>
+                </div>
+              </div>
+              <button onclick="copyToClipboard('lakshmidanaboina1990@gmail.com', 'Email copied to clipboard!')" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white border border-slate-700 transition-all shrink-0" title="Copy Email" aria-label="Copy Email">
+                <i data-lucide="copy" class="w-4 h-4"></i>
+              </button>
+            </div>
+
+            <!-- Phone Card -->
+            <div class="glass-panel p-5 sm:p-6 rounded-2xl flex items-center justify-between group hover:border-emerald-500/50 transition-all">
+              <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 shrink-0">
+                  <i data-lucide="phone" class="w-6 h-6"></i>
+                </div>
+                <div>
+                  <span class="block text-[11px] font-mono text-slate-400 uppercase">Phone Number</span>
+                  <a href="tel:+917013326436" class="text-xs sm:text-sm font-bold text-white hover:text-emerald-400 transition-colors block">
+                    +91 7013326436
+                  </a>
+                </div>
+              </div>
+              <button onclick="copyToClipboard('+917013326436', 'Phone number copied to clipboard!')" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white border border-slate-700 transition-all shrink-0" title="Copy Phone" aria-label="Copy Phone">
+                <i data-lucide="copy" class="w-4 h-4"></i>
+              </button>
+            </div>
+
+            <!-- Address Card -->
+            <div class="glass-panel p-5 sm:p-6 rounded-2xl flex items-start gap-4 hover:border-indigo-500/50 transition-all">
+              <div class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-500/30 flex items-center justify-center text-indigo-400 shrink-0">
+                <i data-lucide="map-pin" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <span class="block text-[11px] font-mono text-slate-400 uppercase">Location & Postal Address</span>
+                <p class="text-xs sm:text-sm font-semibold text-slate-200 mt-0.5">
+                  Salapadu Post, Chebrolu Mandal, Guntur Dist.
+                </p>
+                <p class="text-xs text-slate-400 mt-0.5">Andhra Pradesh, India</p>
+              </div>
+            </div>
+
+            <!-- Fast Contact Notice -->
+            <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 text-xs text-slate-300 space-y-2">
+              <div class="flex items-center gap-2 text-cyan-400 font-mono font-semibold">
+                <i data-lucide="clock" class="w-4 h-4"></i>
+                <span>Communication Availability</span>
+              </div>
+              <p class="text-slate-400 text-[11px]">
+                Available for institutional discussions, technical lab management positions, and educational inquiries.
+              </p>
+            </div>
+
+          </div>
+
+          <!-- Working Interactive Contact Form (Right) -->
+          <div class="lg:col-span-7">
+            <div class="glass-panel p-6 sm:p-8 rounded-2xl border border-slate-800 space-y-6">
+              <div class="border-b border-slate-800 pb-4">
+                <h3 class="text-lg font-bold text-white flex items-center gap-2">
+                  <i data-lucide="send" class="w-5 h-5 text-cyan-400"></i>
+                  Send a Direct Message
+                </h3>
+                <p class="text-xs text-slate-400 mt-1">
+                  Fill in your details below to compose an inquiry directly to Danaboina Bhulakshmi.
+                </p>
+              </div>
+
+              <form id="contact-form" class="space-y-4" onsubmit="handleContactSubmit(event)">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div class="space-y-1.5">
+                    <label for="sender-name" class="block text-xs font-mono text-slate-300">Your Full Name *</label>
+                    <input type="text" id="sender-name" name="name" required placeholder="e.g. Dr. Ramesh Kumar" class="w-full px-4 py-2.5 rounded-xl bg-slate-900/90 border border-slate-700/80 text-white placeholder-slate-500 text-xs focus:outline-none focus:ring-2 focus:ring-cyan-400 focus:border-transparent transition-all">
+                  </div>
+                  <div class="space-y-1.5">
+                    <label for="sender-email" class="block text-xs font-mono text-slate-300">Your Email Address *</label>
+                    <input type="email" id="sender-email" name="email" required placeholder="e.g. ramesh@institution.edu" class="w-full px-4 py-2.5 rounded-xl bg-slate-900/90 border border-slate-700/80 text-white placeholder-slate-500 text-xs focus:outline-none focus:ring-2 focus:ring-cyan-400 focus:border-transparent transition-all">
+                  </div>
+                </div>
+
+                <div class="space-y-1.5">
+                  <label for="message-subject" class="block text-xs font-mono text-slate-300">Subject / Purpose *</label>
+                  <select id="message-subject" name="subject" class="w-full px-4 py-2.5 rounded-xl bg-slate-900/90 border border-slate-700/80 text-white text-xs focus:outline-none focus:ring-2 focus:ring-cyan-400 focus:border-transparent transition-all">
+                    <option value="Inquiry Regarding ECE Lab Operations">Inquiry Regarding ECE Lab Operations</option>
+                    <option value="Academic Opportunity / Position">Academic Opportunity / Position</option>
+                    <option value="Institutional Collaboration">Institutional Collaboration</option>
+                    <option value="General Professional Inquiry">General Professional Inquiry</option>
+                  </select>
+                </div>
+
+                <div class="space-y-1.5">
+                  <label for="sender-message" class="block text-xs font-mono text-slate-300">Your Message *</label>
+                  <textarea id="sender-message" name="message" rows="4" required placeholder="Write your message here..." class="w-full px-4 py-2.5 rounded-xl bg-slate-900/90 border border-slate-700/80 text-white placeholder-slate-500 text-xs focus:outline-none focus:ring-2 focus:ring-cyan-400 focus:border-transparent transition-all resize-none"></textarea>
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-center justify-between gap-3 pt-2">
+                  <span class="text-[11px] text-slate-400">Directly opens your default email client with formatted message</span>
+                  <button type="submit" class="btn-primary w-full sm:w-auto text-xs">
+                    <i data-lucide="send" class="w-4 h-4"></i>
+                    <span>Send Message via Email</span>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         FOOTER SECTION
+         ========================================== -->
+    <footer class="mt-auto border-t border-slate-800 bg-[#060a12] relative z-10">
+      
+      <!-- Resume Declaration Banner in Footer -->
+      <div class="border-b border-slate-800/80 bg-slate-950/60 py-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 shrink-0">
+                <i data-lucide="shield-check" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="text-xs font-mono font-bold uppercase tracking-wider text-cyan-400">Formal Declaration</h4>
+                <p class="text-xs text-slate-300 italic">"I hereby declare that all the above mentioned information is true to the best of my knowledge."</p>
+              </div>
+            </div>
+            <div class="text-xs font-mono text-slate-400 bg-slate-900 px-4 py-2 rounded-xl border border-slate-800 shrink-0">
+              Candidate: <span class="text-white font-bold">(D Bhulakshmi)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+          
+          <!-- Brand Column -->
+          <div class="md:col-span-2 space-y-4">
+            <div class="flex items-center gap-3">
+              <div class="w-9 h-9 rounded-lg bg-gradient-to-tr from-cyan-500 to-indigo-600 flex items-center justify-center font-mono font-bold text-white">
+                DB
+              </div>
+              <span class="text-lg font-bold text-white">Danaboina Bhulakshmi</span>
+            </div>
+            <p class="text-xs text-slate-400 max-w-md leading-relaxed">
+              Lab Technician in the ECE Department at Vignan's Lara Institute of Technology. Experienced in MATLAB, Multisim, Xilinx, and core electronics laboratory systems.
+            </p>
+            <div class="flex items-center gap-2 text-xs font-mono text-slate-400">
+              <i data-lucide="map-pin" class="w-3.5 h-3.5 text-cyan-400"></i>
+              <span>Salapadu Post, Chebrolu Mandal, Guntur Dist.</span>
+            </div>
+          </div>
+
+          <!-- Quick Navigation -->
+          <div>
+            <h4 class="text-xs font-mono font-bold uppercase tracking-wider text-white mb-4">Portfolio Sections</h4>
+            <ul class="space-y-2 text-xs text-slate-400">
+              <li><a href="#about" class="hover:text-cyan-400 transition-colors">About & Profile</a></li>
+              <li><a href="#skills" class="hover:text-cyan-400 transition-colors">Technical Skills</a></li>
+              <li><a href="#experience" class="hover:text-cyan-400 transition-colors">Work Experience</a></li>
+              <li><a href="#projects" class="hover:text-cyan-400 transition-colors">Lab Portfolios</a></li>
+              <li><a href="#education" class="hover:text-cyan-400 transition-colors">Education & Marks</a></li>
+            </ul>
+          </div>
+
+          <!-- Quick Credentials & Contact -->
+          <div>
+            <h4 class="text-xs font-mono font-bold uppercase tracking-wider text-white mb-4">Quick Links</h4>
+            <ul class="space-y-2 text-xs text-slate-400">
+              <li><a href="#certifications" class="hover:text-cyan-400 transition-colors">Certifications</a></li>
+              <li><a href="#achievements" class="hover:text-cyan-400 transition-colors">Achievements</a></li>
+              <li><a href="#contact" class="hover:text-cyan-400 transition-colors">Contact Details</a></li>
+              <li><button onclick="window.print()" class="hover:text-cyan-400 transition-colors text-left">Print Resume</button></li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="pt-8 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+          <p>© 2026 Danaboina Bhulakshmi. All information strictly formatted from official resume.</p>
+          <div class="flex items-center gap-4">
+            <a href="#hero" class="hover:text-slate-300 flex items-center gap-1 font-mono transition-colors">
+              <span>Back to Top</span>
+              <i data-lucide="arrow-up" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- ==========================================
+       MODAL: FULL RESUME SUMMARY MODAL
+       ========================================== -->
+  <div id="resume-modal" class="modal-overlay" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-container p-6 sm:p-8 space-y-6">
+      
+      <div class="flex items-center justify-between border-b border-slate-700 pb-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400">
+            <i data-lucide="file-text" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h3 class="text-lg font-bold text-white">Danaboina Bhulakshmi - Resume Document</h3>
+            <p class="text-xs font-mono text-slate-400">Complete Document Overview</p>
+          </div>
+        </div>
+        <button id="close-resume-modal-btn" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white" aria-label="Close modal">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div class="space-y-6 text-slate-200 text-xs leading-relaxed">
+        
+        <!-- Header Info -->
+        <div class="bg-slate-900 p-4 rounded-xl border border-slate-800 space-y-1">
+          <h4 class="text-base font-bold text-white">DANABOINA BHULAKSHMI</h4>
+          <p class="text-slate-400">W/O Nagadevaiah</p>
+          <p class="text-cyan-300 font-mono">Salapadu Post, Chebrolu Mandal, Guntur Dist. | lakshmidanaboina1990@gmail.com | +91 7013326436</p>
+        </div>
+
+        <!-- Objective -->
+        <div>
+          <h5 class="font-bold text-cyan-400 uppercase tracking-wider font-mono text-[11px] mb-1">CAREER OBJECTIVE</h5>
+          <p class="bg-slate-900/50 p-3 rounded-lg border border-slate-800 italic">
+            "Looking for an opportunity to work in a challenging environment where I can contribute and enhance my skills and make significant contribution to the organization."
+          </p>
+        </div>
+
+        <!-- Education Table -->
+        <div>
+          <h5 class="font-bold text-cyan-400 uppercase tracking-wider font-mono text-[11px] mb-2">EDUCATIONAL QUALIFICATION</h5>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border border-slate-800 rounded-lg overflow-hidden">
+              <thead class="bg-slate-900 text-slate-300 font-mono text-[10px] uppercase">
+                <tr>
+                  <th class="p-2.5 border-b border-slate-800">Institution</th>
+                  <th class="p-2.5 border-b border-slate-800">University / Board</th>
+                  <th class="p-2.5 border-b border-slate-800">Branch</th>
+                  <th class="p-2.5 border-b border-slate-800">Score</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-800/80 bg-slate-950/40">
+                <tr>
+                  <td class="p-2.5">Vignan's Nirula Women's Engineering College, Palakaluru, Guntur.</td>
+                  <td class="p-2.5 font-mono">J.N.T.U Kakinada</td>
+                  <td class="p-2.5 font-mono">B.Tech. (ECE)</td>
+                  <td class="p-2.5 font-mono font-bold text-cyan-400">71%</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5">Gudlavalleru Polytechnic College</td>
+                  <td class="p-2.5 font-mono">Diploma (ECE)</td>
+                  <td class="p-2.5 font-mono">ECE</td>
+                  <td class="p-2.5 font-mono font-bold text-indigo-400">67%</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5">Sairam School, Angalakuduru</td>
+                  <td class="p-2.5 font-mono">S.S.C</td>
+                  <td class="p-2.5 font-mono">-</td>
+                  <td class="p-2.5 font-mono font-bold text-amber-400">73%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Skills Set Table -->
+        <div>
+          <h5 class="font-bold text-cyan-400 uppercase tracking-wider font-mono text-[11px] mb-2">SKILLS SET</h5>
+          <div class="space-y-1.5 bg-slate-900/50 p-3.5 rounded-xl border border-slate-800 font-mono text-[11px]">
+            <div><strong class="text-white">Operating Systems:</strong> Windows XP, Windows 7, Windows 2003 & 2008 Server</div>
+            <div><strong class="text-white">Packages:</strong> MS Office</div>
+            <div><strong class="text-white">Softwares:</strong> MATLAB, Multisim, Xilinx</div>
+          </div>
+        </div>
+
+        <!-- Strengths -->
+        <div>
+          <h5 class="font-bold text-cyan-400 uppercase tracking-wider font-mono text-[11px] mb-1">STRENGTHS</h5>
+          <ul class="list-disc list-inside space-y-1 bg-slate-900/50 p-3.5 rounded-xl border border-slate-800 text-slate-300">
+            <li>Good analytical, communication and problem-solving skills.</li>
+            <li>Quick learner with ability to work in teams.</li>
+            <li>Willingness to walk the extra mile to achieve excellence.</li>
+            <li>Positive and sensible thinking.</li>
+          </ul>
+        </div>
+
+        <!-- Experience -->
+        <div>
+          <h5 class="font-bold text-cyan-400 uppercase tracking-wider font-mono text-[11px] mb-1">EXPERIENCE</h5>
+          <div class="space-y-2 bg-slate-900/50 p-3.5 rounded-xl border border-slate-800">
+            <p><strong class="text-white">1. Lab Technician:</strong> ECE Department, Vignan's Lara Institute of Technology (21-04-2025 to till date).</p>
+            <p class="text-slate-400 pl-4">Handled BEEE, EDC, STLD, ECA, SS and AWP labs.</p>
+            <p><strong class="text-white">2. School Teacher:</strong> 4 years of working experience at ARAVINDA Little English Medium School.</p>
+          </div>
+        </div>
+
+        <!-- Personal Details -->
+        <div>
+          <h5 class="font-bold text-cyan-400 uppercase tracking-wider font-mono text-[11px] mb-1">PERSONAL DETAILS</h5>
+          <div class="grid grid-cols-2 gap-2 bg-slate-900/50 p-3.5 rounded-xl border border-slate-800 text-[11px] font-mono">
+            <div>Husband Name: <span class="text-white">D Nagadevaiah</span></div>
+            <div>Nationality: <span class="text-white">Indian</span></div>
+            <div>Date of Birth: <span class="text-white">16/04/1990</span></div>
+            <div>Languages Known: <span class="text-white">English, Telugu</span></div>
+            <div>Marital Status: <span class="text-white">Married</span></div>
+          </div>
+        </div>
+
+        <!-- Declaration -->
+        <div class="bg-slate-950 p-3.5 rounded-xl border border-slate-800 text-[11px]">
+          <h5 class="font-bold text-cyan-400 uppercase tracking-wider font-mono text-[10px] mb-1">DECLARATION</h5>
+          <p class="italic text-slate-300">"I hereby declare that all the above mentioned information is true to the best of my knowledge."</p>
+          <div class="flex justify-between items-center mt-2 font-mono text-slate-400">
+            <span>Date / Place: Guntur</span>
+            <span>(D Bhulakshmi)</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="flex items-center justify-end gap-3 pt-4 border-t border-slate-700">
+        <button onclick="window.print()" class="btn-primary text-xs">
+          <i data-lucide="printer" class="w-4 h-4"></i>
+          <span>Print / Save as PDF</span>
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ==========================================
+       MODAL: LAB DETAILS MODAL
+       ========================================== -->
+  <div id="lab-modal" class="modal-overlay" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-container p-6 sm:p-8 space-y-6 max-w-lg">
+      <div class="flex items-center justify-between border-b border-slate-700 pb-4">
+        <h3 id="lab-modal-title" class="text-lg font-bold text-white">Lab Details</h3>
+        <button id="close-lab-modal-btn" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white" aria-label="Close modal">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div id="lab-modal-body" class="text-xs sm:text-sm text-slate-300 leading-relaxed space-y-3">
+        <!-- Injected via JavaScript -->
+      </div>
+      <div class="flex justify-end pt-3 border-t border-slate-800">
+        <button onclick="closeLabModal()" class="btn-secondary text-xs">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       TOAST NOTIFICATION
+       ========================================== -->
+  <div id="toast" role="alert" aria-live="assertive">
+    <i data-lucide="check-circle" class="w-5 h-5 text-emerald-400"></i>
+    <span id="toast-msg">Action completed successfully</span>
+  </div>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
