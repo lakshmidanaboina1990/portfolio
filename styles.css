@@ -617,3 +617,56 @@ body {
     color: #2563eb;
     font-weight: bold;
 }
+/* ===== Projects ===== */
+.projects {
+  padding: 70px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.projects .section-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+  background: rgba(79, 140, 255, 0.08);
+  border: 1px solid rgba(79, 140, 255, 0.25);
+  border-radius: 12px;
+  padding: 22px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 22px rgba(79, 140, 255, 0.25);
+}
+
+.project-card h3 {
+  margin: 0 0 10px;
+  font-size: 1.2rem;
+}
+
+.project-card p {
+  margin: 0 0 16px;
+  line-height: 1.5;
+  opacity: 0.85;
+  flex-grow: 1;
+}
+
+.repo-link {
+  color: #4f8cff;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
